@@ -1,5 +1,5 @@
 # Panzio-halozat
-A ##panzio## halozatot "Cisco Packet Tracer-ben" raktuk össze.
+A **panzio** halozatot "Cisco Packet Tracer-ben" raktuk össze.
 
 ## Eszközök
 - R0: panzio
