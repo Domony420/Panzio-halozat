@@ -21,3 +21,8 @@ A **panzio** halozatot "Cisco Packet Tracer-ben" raktuk össze.
 access-list 1 permit 192.168.10.0 0.0.0.255
 ip nat inside source list 1 interface g0/2 overload
 ```
+## Teendők
+
+- [X] Pat a belso halozatnak
+- [X] Statikus nat
+- [ ] Vendeg wifi jelszo
